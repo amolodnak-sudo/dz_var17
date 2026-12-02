@@ -1,0 +1,4 @@
+/* Конфигурация веб-сервера */
+PORT <- 8080
+HOST <- "localhost"
+TIMEOUT <- ^{PORT + 10}
